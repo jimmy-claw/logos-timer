@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/timer_module">
+        <file>MainView.qml</file>
+    </qresource>
+</RCC>

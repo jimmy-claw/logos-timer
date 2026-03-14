@@ -1,0 +1,2 @@
+/home/jimmy/logos-timer/build-module/timer_module_plugin_autogen/include/../UVLADIE3JM/moc_timer_module.cpp.json
+/home/jimmy/logos-timer/build-module/timer_module_plugin_autogen/include/../UVLADIE3JM/moc_timer_module_plugin.cpp.json

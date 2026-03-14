@@ -1,0 +1,225 @@
+[
+    {
+        "classes": [
+            {
+                "className": "TimerModule",
+                "lineNumber": 15,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "name": "start",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "name": "stop",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "name": "reset",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "name": "addLap",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "isConst": true,
+                        "name": "getElapsedMs",
+                        "returnType": "qint64"
+                    },
+                    {
+                        "access": "public",
+                        "index": 7,
+                        "isConst": true,
+                        "name": "getLaps",
+                        "returnType": "QVariantList"
+                    },
+                    {
+                        "access": "public",
+                        "index": 8,
+                        "isConst": true,
+                        "name": "getIsRunning",
+                        "returnType": "bool"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "name": "isRunning",
+                        "notify": "isRunningChanged",
+                        "read": "getIsRunning",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false
+                    }
+                ],
+                "qualifiedClassName": "TimerModule",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "isRunningChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "eventName",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "args",
+                                "type": "QVariantList"
+                            }
+                        ],
+                        "index": 1,
+                        "name": "eventResponse",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "timer_module.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "TimerModulePlugin",
+                "interfaces": [
+                    [
+                        {
+                            "className": "PluginInterface",
+                            "id": "\"com.example.PluginInterface\""
+                        }
+                    ]
+                ],
+                "lineNumber": 20,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "isConst": true,
+                        "name": "version",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "api",
+                                "type": "LogosAPI*"
+                            }
+                        ],
+                        "index": 2,
+                        "name": "initLogos",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "isConst": true,
+                        "name": "start",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "isConst": true,
+                        "name": "stop",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "isConst": true,
+                        "name": "reset",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "isConst": true,
+                        "name": "addLap",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 7,
+                        "isConst": true,
+                        "name": "getElapsedMs",
+                        "returnType": "qint64"
+                    },
+                    {
+                        "access": "public",
+                        "index": 8,
+                        "isConst": true,
+                        "name": "getLaps",
+                        "returnType": "QVariantList"
+                    },
+                    {
+                        "access": "public",
+                        "index": 9,
+                        "isConst": true,
+                        "name": "getIsRunning",
+                        "returnType": "bool"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "TimerModulePlugin",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "eventName",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "args",
+                                "type": "QVariantList"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "eventResponse",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    },
+                    {
+                        "access": "public",
+                        "name": "PluginInterface"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "timer_module_plugin.h",
+        "outputRevision": 69
+    }
+]

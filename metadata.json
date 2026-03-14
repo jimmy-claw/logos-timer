@@ -1,0 +1,19 @@
+{
+  "name": "timer_module",
+  "version": "0.1.0",
+  "description": "Stopwatch timer module",
+  "author": "TODO: Your Name",
+  "type": "core",
+  "category": "general",
+  "main": {
+    "linux-x86_64": "timer_module_plugin.so",
+    "linux-amd64": "timer_module_plugin.so",
+    "linux-arm64": "timer_module_plugin.so",
+    "linux-aarch64": "timer_module_plugin.so",
+    "darwin-x86_64": "timer_module_plugin.dylib",
+    "darwin-arm64": "timer_module_plugin.dylib",
+    "windows-x86_64": "timer_module_plugin.dll"
+  },
+  "dependencies": [],
+  "capabilities": []
+}

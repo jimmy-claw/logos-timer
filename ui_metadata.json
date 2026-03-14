@@ -1,0 +1,13 @@
+{
+    "name": "timer_ui",
+    "version": "0.1.0",
+    "description": "Stopwatch timer UI plugin",
+    "author": "TODO: Your Name",
+    "type": "ui",
+    "category": "general",
+    "dependencies": ["timer_module"],
+    "main": {
+        "linux-amd64": "timer_ui.so"
+    },
+    "manifestVersion": "0.1.0"
+}

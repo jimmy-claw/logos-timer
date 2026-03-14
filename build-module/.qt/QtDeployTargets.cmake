@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_timer_module_plugin_FILE /home/jimmy/logos-timer/build-module/timer_module_plugin.so)
+set(__QT_DEPLOY_TARGET_timer_module_plugin_TYPE MODULE_LIBRARY)
